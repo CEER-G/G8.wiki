@@ -14,7 +14,7 @@
 ![Screenshot (13)](https://user-images.githubusercontent.com/127647217/236118812-bb17b090-9b9a-4493-8c73-9d38e40aa7b8.jpg)
 
 # 3.4 Subsystem Unit
-1.Putting the Grain
-2.Filtering Unit
-3.Indication Unit
-4.Filtering Unit
+1.Putting the Grain.
+2.Filtering Unit.
+3.Indication Unit.
+4.Filtering Unit.
