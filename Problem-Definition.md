@@ -1,5 +1,5 @@
 ## Need statement: 
-### A household product making company prepares a Grain filtering machine to filter the grains with foreign particles.
+### A NGO needs grain filtering system for food processing.
 ## **1.1 Question and answers**
                                                   Table 1: Question and answers
 
