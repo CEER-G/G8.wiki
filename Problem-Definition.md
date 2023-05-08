@@ -1,4 +1,4 @@
-## Need statement: 
+## NEED STATEMENT :- ##
 ### A NGO needs grain filtering system for food processing.
 ## **1.1 Question and answers**
                                                   Table 1: Question and answers
@@ -49,7 +49,7 @@
 |3|The machine should have light body|
 |4|Machine shoul be user   friendaly|
 
-## Problem defination version 1.1 -
+## PROBLEM DEFINATIOM VERSION 1.1 :- ##
 ### _Design a aotomated grain filtering machine,it should have light body, which can be cleanable and user friendly_
 
 ## **1.4 Identifying constraints**
@@ -62,7 +62,7 @@
 |3|Weight of the machine should below  3kg|
 |4|The cost of this machine should be below 3500|
 
-## Problem defination version 1.2 -
+## PROBLEM DEDINATION VEESION 1.2 :- ##
 ### _Design a aotomated grain filtering machine,it should have light body, which can be cleanable and user friendly. The  dimention of the machine be 1*1*1,weight of machine should below 3kg.The cost of machine should not exceed 3500._ 
 
 ## **1.5 Establish Functions**
@@ -77,5 +77,5 @@
 |5|We can change   the sieves|
 |6|Generally it is  designed to be energy efficient|
 
-## Problem defination version 1.3 -
+## PROBLEM DEFINATION VERSION 1.3 :- ##
 ### _Design a aotomated grain filtering machine,it should have light body, which can be cleanable and user friendly. The  dimention of the machine be 1*1*1,weight of machine should below 3kg.The cost of machine should not exceed 3500. It should filter different sizes of grains,the speed can be controlled by mobile,It should have alert system,it should not produce large sound while working and we could change the sieves._
