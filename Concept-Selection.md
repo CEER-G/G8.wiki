@@ -15,5 +15,7 @@
 |(-) score||	0|	4|	2 |	4|
 |Total score||	0|	36|	50|	32|
 ## Selected Concept-
+![IMG_20230518_193620](https://github.com/CEER-G/G8/assets/127647217/a8324212-751f-46d5-8983-003546f6ed62)
+
 
 
