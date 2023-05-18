@@ -1,1 +1,0 @@
-# Hello we are team G-8
